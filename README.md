@@ -339,7 +339,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 <div align="center">
 
-**Built with JitterX**
+**Built by JitterX**
 
 *A cross-language symphony of Rust 🦀 + Java ☕ + React ⚛️*
 
