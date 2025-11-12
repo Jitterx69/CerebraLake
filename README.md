@@ -352,7 +352,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Mohit** (Jitterx69)
 
 - GitHub: [@Jitterx69](https://github.com/Jitterx69)
-- Email: developer@cerebralake.dev
+- Email: jitterx69@gmail.com
 - Project Link: [https://github.com/Jitterx69/CerebraLake](https://github.com/Jitterx69/CerebraLake)
 
 ---
