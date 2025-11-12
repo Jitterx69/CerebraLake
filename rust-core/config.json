@@ -1,0 +1,6 @@
+{
+  "storage": {
+    "path": "data",
+    "batch_size": 5
+  }
+}

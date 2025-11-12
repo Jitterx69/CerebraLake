@@ -1,0 +1,6 @@
+server:
+  port: 0
+
+cerebralake:
+  optimize-cron: "0 */1 * * * *" # every minute
+  rust-port-file: "../CerebraLake/active_port.txt"

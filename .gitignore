@@ -1,0 +1,22 @@
+# Rust
+target/
+Cargo.lock
+
+# Java / Maven
+**/target/
+*.log
+*.class
+
+# React / Node
+node_modules/
+dist/
+build/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# System files
+.DS_Store
+.env
